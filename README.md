@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-    <img alt="Profile Views" src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=visits&color=success&style=flat-square"/>
+    <img alt="Profile Views" src="https://komarev.com/ghpvc/?username=zaidhashash&label=visits&color=success&style=flat-square"/>
     <a href="https://github.com/YOUR_USERNAME/YOUR_USERNAME" target="_blank"><img alt="Last Commit" src="https://img.shields.io/github/last-commit/YOUR_USERNAME/YOUR_USERNAME?label=profile%20updated&style=flat-square"></a>
 </p>
 
