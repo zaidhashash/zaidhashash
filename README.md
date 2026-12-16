@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 I am a student at the Jordan University of Science and Technology, majoring in Data Science <br>✨I aspire to be a professional in the field of machine learning and artificial intelligence engineering  
+🎓 I am a student at the Jordan University of Science and Technology, majoring in Data Science <br>✨I aspire to be a professional in the field of software development, machine learning and artificial intelligence engineering  
 
 
 ## 🌐 Socials:
