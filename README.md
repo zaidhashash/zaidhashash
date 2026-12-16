@@ -39,7 +39,6 @@
     <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white">
     <img alt="Docker" src="https://img.shields.io/badge/-Docker-0db7ed?style=flat-square&logo=docker&logoColor=white">
     <img alt="Git" src="https://img.shields.io/badge/-Git-F05033?style=flat-square&logo=git&logoColor=white">
-    <img alt="Canva" src="https://img.shields.io/badge/-Canva-00C4CC?style=flat-square&logo=Canva&logoColor=white">
 </p>
 
 <p align="center">
