@@ -15,7 +15,6 @@
 </p>
 
 <p align="center">
-    <a href="https://github.com/zaidhashash?tab=repositories" target="_blank"><img alt="Code" src="https://img.shields.io/badge/-All%20Repos-000000?style=flat-square&logo=Git&logoColor=white"></a>
     <a href="https://github.com/zaidhashash?tab=repositories&language=python" target="_blank"><img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=Python&logoColor=white"></a>
     <a href="https://github.com/zaidhashash?tab=repositories&language=c%2B%2B" target="_blank"><img alt="C++" src="https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=C%2B%2B&logoColor=white"></a>
     <a href="https://github.com/zaidhashash?tab=repositories&language=javascript" target="_blank"><img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-323330?style=flat-square&logo=JavaScript&logoColor=F7DF1E"></a>
